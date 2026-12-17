@@ -1,5 +1,5 @@
-import { Portfolio } from "@/components/Portfolio";
+import { AtlasPortfolio } from "@/components/AtlasPortfolio";
 
 export default function HomePage() {
-  return <Portfolio />;
+  return <AtlasPortfolio />;
 }
